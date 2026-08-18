@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ajay K V - Information Science Engineering Student, Developer & Tech Enthusiast specializing in Software Development, AI, and Cybersecurity.">
+  <meta name="keywords" content="Ajay K V, Portfolio, Information Science Engineering, Software Engineer, Python Developer, Web Developer, AI, Cybersecurity">
+  <meta name="author" content="Ajay K V">
+  
+  <!-- Open Graph / Social Media Meta -->
+  <meta property="og:title" content="Ajay K V | Portfolio - Information Science Engineering">
+  <meta property="og:description" content="Explore projects, skills, education and achievements of Ajay K V.">
+  <meta property="og:type" content="website">
+  
+  <title>Ajay K V | Information Science Engineering Student & Developer</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- RemixIcon for crisp modern vector icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Scroll Progress Indicator Bar -->
+  <div id="scroll-progress" class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Ajay K V Home">
+        <span class="logo-badge">AKV</span>
+        <span class="logo-text">Ajay <span class="accent-text">K V</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active"><i class="ri-home-4-line"></i> Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link"><i class="ri-user-3-line"></i> About</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link"><i class="ri-graduation-cap-line"></i> Education</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link"><i class="ri-code-s-slash-line"></i> Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link"><i class="ri-folder-shield-2-line"></i> Projects</a></li>
+          <li class="nav-item"><a href="#achievements" class="nav-link"><i class="ri-trophy-line"></i> Achievements</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link"><i class="ri-mail-send-line"></i> Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <i class="ri-moon-clear-line dark-icon"></i>
+          <i class="ri-sun-line light-icon"></i>
+        </button>
+
+        <!-- Resume Download / View Button -->
+        <button class="btn btn-outline btn-sm resume-btn" id="open-resume-modal" aria-label="View and Download Resume">
+          <i class="ri-file-download-line"></i>
+          <span>Resume</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="nav-toggle" class="nav-toggle-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <i class="ri-menu-4-line menu-icon"></i>
+          <i class="ri-close-line close-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Backdrop Overlay -->
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section section" id="hero">
+      <div class="hero-bg-glow glow-1" aria-hidden="true"></div>
+      <div class="hero-bg-glow glow-2" aria-hidden="true"></div>
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content" data-reveal="fade-up">
+          <div class="status-pill">
+            <span class="status-indicator"></span>
+            <span>Available for Opportunities & Collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Ajay K V</span>
+          </h1>
+
+          <div class="hero-subtitle-container">
+            <span class="static-subtitle">Passionate about</span>
+            <span class="dynamic-typing" id="dynamic-typing"></span>
+            <span class="typing-cursor">|</span>
+          </div>
+
+          <p class="hero-description">
+            Information Science Engineering student with strong foundation in software engineering, 
+            artificial intelligence, cybersecurity, and full-stack problem solving. Eager to apply technical skills to real-world projects and continuously learn emerging technologies.
+          </p>
+
+          <!-- Quick Location & Education Tag -->
+          <div class="hero-meta-tags">
+            <span class="meta-tag"><i class="ri-map-pin-2-line"></i> Karnataka, India</span>
+            <span class="meta-tag"><i class="ri-building-4-line"></i> Jain Institute of Technology</span>
+            <span class="meta-tag"><i class="ri-award-line"></i> ISE 2024 – Present</span>
+          </div>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <i class="ri-arrow-right-up-line"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get In Touch</span>
+              <i class="ri-chat-1-line"></i>
+            </a>
+            <a href="Ajay_KV_Resume.pdf" download="Ajay_KV_Resume.pdf" class="btn btn-accent" id="hero-download-pdf" title="Download Ajay K V Resume">
+              <i class="ri-file-download-fill"></i>
+              <span>Download PDF</span>
+            </a>
+            <button class="btn btn-ghost" id="hero-resume-trigger" title="Preview Resume Online">
+              <i class="ri-eye-line"></i>
+              <span>Preview Resume</span>
+            </button>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-social-links">
+            <span class="social-label">Connect with me:</span>
+            <div class="social-icons">
+              <a href="https://github.com/ajayjitd2025-commits" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile" title="GitHub">
+                <i class="ri-github-fill"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/ajay-kaas-502549341" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile" title="LinkedIn">
+                <i class="ri-linkedin-fill"></i>
+              </a>
+              <a href="mailto:ajayjitd2025@gmail.com" class="social-link" aria-label="Email Me" title="Email: ajayjitd2025@gmail.com">
+                <i class="ri-mail-fill"></i>
+              </a>
+              <a href="tel:+916360439348" class="social-link" aria-label="Call Me" title="Phone: +91 63604 39348">
+                <i class="ri-phone-fill"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Tech Avatar Card -->
+        <div class="hero-visual" data-reveal="fade-left">
+          <div class="avatar-card-wrapper">
+            <div class="avatar-card-glow"></div>
+            <div class="avatar-card">
+              <div class="avatar-header">
+                <div class="window-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <span class="window-title">developer_profile.py</span>
+                <span class="window-badge"><i class="ri-terminal-box-line"></i> Active</span>
+              </div>
+              
+              <div class="avatar-inner">
+                <div class="code-preview">
+                  <pre><code><span class="code-keyword">class</span> <span class="code-class">Engineer</span>:
+    <span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):
+        self.name = <span class="code-string">"Ajay K V"</span>
+        self.branch = <span class="code-string">"Info Science & Engg"</span>
+        self.college = <span class="code-string">"JIT Davangere"</span>
+        self.passions = [
+            <span class="code-string">"Software Dev"</span>,
+            <span class="code-string">"Cybersecurity"</span>,
+            <span class="code-string">"AI & ML"</span>
+        ]
+    
+    <span class="code-keyword">def</span> <span class="code-func">current_focus</span>(self):
+        <span class="code-keyword">return</span> <span class="code-string">"Building impactful tech solutions & scaling skills"</span></code></pre>
+                </div>
+
+                <!-- Floating Tech Badges -->
+                <div class="floating-badge badge-top-right">
+                  <i class="ri-shield-keyhole-line"></i>
+                  <span>Security & AI</span>
+                </div>
+                <div class="floating-badge badge-bottom-left">
+                  <i class="ri-code-box-line"></i>
+                  <span>Python • C • Java</span>
+                </div>
+                <div class="floating-badge badge-bottom-right">
+                  <i class="ri-database-2-line"></i>
+                  <span>MySQL • Web</span>
+                </div>
+              </div>
+
+              <!-- Quick Metric Strip -->
+              <div class="avatar-stats-strip">
+                <div class="metric-item">
+                  <span class="metric-number">4+</span>
+                  <span class="metric-label">Key Projects</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                  <span class="metric-number">88%</span>
+                  <span class="metric-label">PUC Score</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                  <span class="metric-number">100%</span>
+                  <span class="metric-label">Dedication</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section" id="about">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-badge"><i class="ri-user-star-line"></i> About Me</span>
+          <h2 class="section-title">Driven by Curiosity & <span class="gradient-text">Engineering Excellence</span></h2>
+          <p class="section-subtitle">A glimpse into my background, aspirations, and foundational competencies.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Career Objective Card -->
+          <div class="about-card objective-card" data-reveal="fade-up">
+            <div class="card-icon-title">
+              <div class="icon-box"><i class="ri-compass-3-line"></i></div>
+              <h3>Career Objective</h3>
+            </div>
+            <p class="objective-text">
+              Motivated <strong>Information Science Engineering</strong> student with a strong interest in <strong>software development</strong>, <strong>cybersecurity</strong>, <strong>artificial intelligence</strong>, and <strong>problem solving</strong>. Possess knowledge of Python, C, Java, web technologies, databases, and development tools. Eager to apply technical skills to real-world projects and continuously learn emerging technologies.
+            </p>
+
+            <!-- Personal Info List -->
+            <div class="personal-info-grid">
+              <div class="info-item">
+                <div class="info-icon"><i class="ri-user-line"></i></div>
+                <div>
+                  <span class="info-label">Full Name</span>
+                  <span class="info-value">Ajay K V</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="ri-mail-line"></i></div>
+                <div>
+                  <span class="info-label">Email</span>
+                  <a href="mailto:ajayjitd2025@gmail.com" class="info-value link-value">ajayjitd2025@gmail.com</a>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="ri-phone-line"></i></div>
+                <div>
+                  <span class="info-label">Phone</span>
+                  <a href="tel:+916360439348" class="info-value link-value">+91 63604 39348</a>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="ri-map-pin-line"></i></div>
+                <div>
+                  <span class="info-label">Location</span>
+                  <span class="info-value">Karnataka, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills & Languages Column -->
+          <div class="about-secondary-column">
+            <!-- Soft Skills Card -->
+            <div class="about-card" data-reveal="fade-up" data-delay="100">
+              <div class="card-icon-title">
+                <div class="icon-box"><i class="ri-mental-health-line"></i></div>
+                <h3>Soft Skills & Strengths</h3>
+              </div>
+              <div class="tags-container">
+                <div class="skill-pill"><i class="ri-checkbox-circle-fill"></i> Problem Solving</div>
+                <div class="skill-pill"><i class="ri-checkbox-circle-fill"></i> Teamwork and Collaboration</div>
+                <div class="skill-pill"><i class="ri-checkbox-circle-fill"></i> Communication</div>
+                <div class="skill-pill"><i class="ri-checkbox-circle-fill"></i> Quick Learning</div>
+                <div class="skill-pill"><i class="ri-checkbox-circle-fill"></i> Leadership</div>
+                <div class="skill-pill"><i class="ri-checkbox-circle-fill"></i> Critical Thinking</div>
+                <div class="skill-pill"><i class="ri-checkbox-circle-fill"></i> Adaptability</div>
+              </div>
+            </div>
+
+            <!-- Languages Spoken Card -->
+            <div class="about-card" data-reveal="fade-up" data-delay="200">
+              <div class="card-icon-title">
+                <div class="icon-box"><i class="ri-translate-2"></i></div>
+                <h3>Languages Known</h3>
+              </div>
+              <div class="languages-grid">
+                <div class="lang-item">
+                  <div class="lang-header">
+                    <span class="lang-name">English</span>
+                    <span class="lang-level">Fluent / Professional</span>
+                  </div>
+                  <div class="lang-bar"><div class="lang-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="lang-item">
+                  <div class="lang-header">
+                    <span class="lang-name">Kannada</span>
+                    <span class="lang-level">Native / Mother Tongue</span>
+                  </div>
+                  <div class="lang-bar"><div class="lang-fill" style="width: 100%;"></div></div>
+                </div>
+                <div class="lang-item">
+                  <div class="lang-header">
+                    <span class="lang-name">Hindi</span>
+                    <span class="lang-level">Conversational</span>
+                  </div>
+                  <div class="lang-bar"><div class="lang-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="lang-item">
+                  <div class="lang-header">
+                    <span class="lang-name">Telugu</span>
+                    <span class="lang-level">Conversational</span>
+                  </div>
+                  <div class="lang-bar"><div class="lang-fill" style="width: 75%;"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education-section section" id="education">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-badge"><i class="ri-graduation-cap-line"></i> Academic Journey</span>
+          <h2 class="section-title">Education & <span class="gradient-text">Qualifications</span></h2>
+          <p class="section-subtitle">Consistent academic track record in engineering and foundational sciences.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <!-- Item 1: Bachelor of Engineering -->
+          <div class="timeline-item" data-reveal="fade-up">
+            <div class="timeline-dot"><i class="ri-book-open-line"></i></div>
+            <div class="timeline-card current-education">
+              <div class="timeline-badge-pill">Current Degree</div>
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-degree">Bachelor of Engineering – Information Science and Engineering</h3>
+                  <h4 class="timeline-institution"><i class="ri-building-2-line"></i> Jain Institute of Technology, Davangere, Karnataka</h4>
+                </div>
+                <span class="timeline-period"><i class="ri-calendar-line"></i> 2024 – Present</span>
+              </div>
+              <p class="timeline-description">
+                Focusing on core Information Science principles including Object-Oriented Programming, Data Structures, Algorithms, Database Management Systems, Computer Networks, and Artificial Intelligence fundamentals.
+              </p>
+              <div class="timeline-tags">
+                <span class="tag">Information Science</span>
+                <span class="tag">Software Engineering</span>
+                <span class="tag">DBMS & OS</span>
+                <span class="tag">AI & ML Foundations</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Pre-University -->
+          <div class="timeline-item" data-reveal="fade-up" data-delay="100">
+            <div class="timeline-dot"><i class="ri-award-line"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-degree">Pre-University</h3>
+                  <h4 class="timeline-institution"><i class="ri-building-2-line"></i> Chinmuladri PU College, Chitradurga, Karnataka</h4>
+                </div>
+                <span class="timeline-period"><i class="ri-calendar-line"></i> 2022 – 2024</span>
+              </div>
+              <div class="score-badge">
+                <i class="ri-medal-fill"></i>
+                <span>Percentage: <strong>88%</strong> (Distinction)</span>
+              </div>
+              <p class="timeline-description">
+                Built strong foundation in Mathematics, Physics, Chemistry, and analytical problem solving, preparing for advanced undergraduate engineering studies.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 3: SSLC -->
+          <div class="timeline-item" data-reveal="fade-up" data-delay="200">
+            <div class="timeline-dot"><i class="ri-school-line"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-degree">SSLC (10th Standard)</h3>
+                  <h4 class="timeline-institution"><i class="ri-building-2-line"></i> Indian International CBSE School, Chitradurga</h4>
+                </div>
+                <span class="timeline-period"><i class="ri-calendar-line"></i> 2022</span>
+              </div>
+              <div class="score-badge">
+                <i class="ri-medal-fill"></i>
+                <span>Percentage: <strong>82%</strong></span>
+              </div>
+              <p class="timeline-description">
+                Completed secondary education with comprehensive academic excellence, co-curricular involvement, and scientific orientation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="skills-section section" id="skills">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-badge"><i class="ri-code-box-line"></i> Core Expertise</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills & Arsenal</span></h2>
+          <p class="section-subtitle">Proficiencies acquired across languages, full-stack tools, databases, and core computer science concepts.</p>
+        </div>
+
+        <!-- Skills Filter Tabs -->
+        <div class="skills-filter-tabs" data-reveal="fade-up">
+          <button class="skill-tab-btn active" data-filter="all">All Skills</button>
+          <button class="skill-tab-btn" data-filter="languages">Languages</button>
+          <button class="skill-tab-btn" data-filter="web">Web & DB</button>
+          <button class="skill-tab-btn" data-filter="core">Core Concepts</button>
+          <button class="skill-tab-btn" data-filter="tools">Tools & Domains</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming Languages -->
+          <div class="skill-category-card" data-category="languages" data-reveal="fade-up">
+            <div class="category-header">
+              <div class="cat-icon"><i class="ri-code-s-slash-fill"></i></div>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name"><i class="ri-file-code-line"></i> Python</span>
+                  <span class="skill-percent">Advanced</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name"><i class="ri-braces-line"></i> C</span>
+                  <span class="skill-percent">Proficient</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 82%;"></div></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name"><i class="ri-cup-line"></i> Java</span>
+                  <span class="skill-percent">Proficient</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 80%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Web Technologies & Databases -->
+          <div class="skill-category-card" data-category="web" data-reveal="fade-up" data-delay="100">
+            <div class="category-header">
+              <div class="cat-icon"><i class="ri-global-line"></i></div>
+              <h3>Web Technologies & Databases</h3>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name"><i class="ri-html5-fill"></i> HTML, CSS, JavaScript</span>
+                  <span class="skill-percent">Advanced</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name"><i class="ri-database-2-fill"></i> MySQL</span>
+                  <span class="skill-percent">Proficient</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Core Concepts -->
+          <div class="skill-category-card" data-category="core" data-reveal="fade-up" data-delay="200">
+            <div class="category-header">
+              <div class="cat-icon"><i class="ri-cpu-line"></i></div>
+              <h3>Core Concepts</h3>
+            </div>
+            <div class="skill-chips-grid">
+              <div class="skill-chip">
+                <i class="ri-node-tree"></i>
+                <span>Data Structures</span>
+              </div>
+              <div class="skill-chip">
+                <i class="ri-flow-chart"></i>
+                <span>Algorithms</span>
+              </div>
+              <div class="skill-chip">
+                <i class="ri-server-line"></i>
+                <span>DBMS</span>
+              </div>
+              <div class="skill-chip">
+                <i class="ri-shapes-line"></i>
+                <span>OOP</span>
+              </div>
+              <div class="skill-chip">
+                <i class="ri-terminal-window-line"></i>
+                <span>Operating Systems</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools & Focus Domains -->
+          <div class="skill-category-card" data-category="tools" data-reveal="fade-up" data-delay="300">
+            <div class="category-header">
+              <div class="cat-icon"><i class="ri-tools-line"></i></div>
+              <h3>Tools & Other Interests</h3>
+            </div>
+            
+            <div class="tools-sub-block">
+              <span class="sub-block-title">Development Tools</span>
+              <div class="tool-tags-list">
+                <span class="tool-tag"><i class="ri-terminal-box-line"></i> VS Code</span>
+                <span class="tool-tag"><i class="ri-file-word-2-line"></i> MS Word</span>
+                <span class="tool-tag"><i class="ri-file-excel-2-line"></i> MS Excel</span>
+                <span class="tool-tag"><i class="ri-file-ppt-2-line"></i> MS PowerPoint</span>
+              </div>
+            </div>
+
+            <div class="tools-sub-block">
+              <span class="sub-block-title">Other Interests</span>
+              <div class="tool-tags-list">
+                <span class="tool-tag domain-tag"><i class="ri-shield-keyhole-line"></i> Cybersecurity</span>
+                <span class="tool-tag domain-tag"><i class="ri-brain-line"></i> Artificial Intelligence</span>
+                <span class="tool-tag domain-tag"><i class="ri-robot-2-line"></i> Machine Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section section" id="projects">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-badge"><i class="ri-folder-shield-2-line"></i> Portfolio Work</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Real-world applications spanning web platforms, security analyzers, AI concepts, and management systems.</p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="projects-filter" data-reveal="fade-up">
+          <button class="filter-btn active" data-filter="all">All Projects (4)</button>
+          <button class="filter-btn" data-filter="fullstack">Web / Full-Stack</button>
+          <button class="filter-btn" data-filter="aiml">AI / ML & Security</button>
+          <button class="filter-btn" data-filter="python">Python Applications</button>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="projects-grid">
+          
+          <!-- Project 1: College ERP Management System -->
+          <div class="project-card" data-category="fullstack" data-reveal="fade-up">
+            <div class="project-card-banner">
+              <div class="project-badge"><i class="ri-building-4-line"></i> Enterprise System</div>
+              <div class="banner-icon-bg">
+                <i class="ri-community-line"></i>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">College ERP Management System</h3>
+              <p class="project-description">
+                Developed a college ERP system to manage academic and administrative activities through a centralized platform. Implemented modules for student management, faculty management, attendance, academic records, and other college-related operations.
+              </p>
+              
+              <div class="project-highlights">
+                <div class="highlight-item"><i class="ri-check-line"></i> Student & faculty management modules</div>
+                <div class="highlight-item"><i class="ri-check-line"></i> Attendance & academic records management</div>
+                <div class="highlight-item"><i class="ri-check-line"></i> User-friendly interface for administration efficiency</div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">HTML</span>
+                <span class="tech-pill">CSS</span>
+                <span class="tech-pill">JavaScript</span>
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">MySQL</span>
+              </div>
+
+              <div class="project-card-footer">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project="erp">
+                  <i class="ri-eye-line"></i> View Details
+                </button>
+                <a href="https://github.com/ajayjitd2025-commits" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost" aria-label="GitHub Source">
+                  <i class="ri-github-line"></i> Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Password Strength Analyzer -->
+          <div class="project-card featured-project" data-category="aiml" data-reveal="fade-up" data-delay="100">
+            <div class="project-card-banner banner-teal">
+              <div class="project-badge"><i class="ri-shield-check-line"></i> Security & ML • Interactive Demo</div>
+              <div class="banner-icon-bg">
+                <i class="ri-lock-password-line"></i>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="featured-indicator">✨ Live Interactive Demo Included</div>
+              <h3 class="project-title">Password Strength Analyzer</h3>
+              <p class="project-description">
+                Developed a password security tool that evaluates password strength and provides real-time suggestions for improving security. Explored machine learning approaches such as Naive Bayes and SVM for text-based password classification.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item"><i class="ri-check-line"></i> Evaluates password strength & entropy</div>
+                <div class="highlight-item"><i class="ri-check-line"></i> Real-time security suggestions</div>
+                <div class="highlight-item"><i class="ri-check-line"></i> Explored Naive Bayes & SVM ML classification</div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">Machine Learning</span>
+                <span class="tech-pill">HTML</span>
+                <span class="tech-pill">CSS</span>
+                <span class="tech-pill">JavaScript</span>
+              </div>
+
+              <div class="project-card-footer">
+                <button class="btn btn-sm btn-accent project-modal-trigger" data-project="password">
+                  <i class="ri-play-circle-line"></i> Try Live Analyzer
+                </button>
+                <a href="https://github.com/ajayjitd2025-commits" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost" aria-label="GitHub Source">
+                  <i class="ri-github-line"></i> Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Emotion-Aware AI Chatbot -->
+          <div class="project-card" data-category="aiml" data-reveal="fade-up" data-delay="200">
+            <div class="project-card-banner banner-purple">
+              <div class="project-badge"><i class="ri-robot-2-line"></i> AI / Computer Vision</div>
+              <div class="banner-icon-bg">
+                <i class="ri-emotion-happy-line"></i>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Emotion-Aware AI Chatbot</h3>
+              <p class="project-description">
+                Designed an AI chatbot concept that analyzes user emotions and generates context-aware responses. Explored facial-expression analysis using computer vision to identify emotions through camera input.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item"><i class="ri-check-line"></i> Analyzes user emotions for context-aware replies</div>
+                <div class="highlight-item"><i class="ri-check-line"></i> Explored facial-expression analysis with Computer Vision</div>
+                <div class="highlight-item"><i class="ri-check-line"></i> Dynamic empathetic response generation</div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">AI / ML</span>
+                <span class="tech-pill">Computer Vision</span>
+              </div>
+
+              <div class="project-card-footer">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project="emotion">
+                  <i class="ri-eye-line"></i> View Details
+                </button>
+                <a href="https://github.com/ajayjitd2025-commits" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost" aria-label="GitHub Source">
+                  <i class="ri-github-line"></i> Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Cafe Management System -->
+          <div class="project-card" data-category="python" data-reveal="fade-up" data-delay="300">
+            <div class="project-card-banner banner-amber">
+              <div class="project-badge"><i class="ri-cup-line"></i> Python Application</div>
+              <div class="banner-icon-bg">
+                <i class="ri-restaurant-line"></i>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Cafe Management System</h3>
+              <p class="project-description">
+                Developed a Python-based application for managing cafe items, orders, billing, and customer transactions. Applied programming fundamentals, functions, and data structures to automate common cafe operations.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item"><i class="ri-check-line"></i> Cafe items catalog & order management</div>
+                <div class="highlight-item"><i class="ri-check-line"></i> Automated billing & transaction calculations</div>
+                <div class="highlight-item"><i class="ri-check-line"></i> Applied programming fundamentals & data structures</div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Python</span>
+              </div>
+
+              <div class="project-card-footer">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project="cafe">
+                  <i class="ri-eye-line"></i> View Details
+                </button>
+                <a href="https://github.com/ajayjitd2025-commits" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost" aria-label="GitHub Source">
+                  <i class="ri-github-line"></i> Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Activities Section -->
+    <section class="achievements-section section" id="achievements">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-badge"><i class="ri-trophy-line"></i> Milestones</span>
+          <h2 class="section-title">Achievements & <span class="gradient-text">Activities</span></h2>
+          <p class="section-subtitle">Participation in competitive hackathons and collaborative technological events.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Achievement 1 -->
+          <div class="achievement-card" data-reveal="fade-up">
+            <div class="achievement-icon-wrapper">
+              <i class="ri-trophy-fill"></i>
+            </div>
+            <div class="achievement-content">
+              <div class="achievement-tag">Innovation & Hackathons</div>
+              <h3 class="achievement-heading">Technical Hackathons</h3>
+              <p class="achievement-desc">
+                Participated in technical hackathons and developed innovative technology-based solutions.
+              </p>
+              <div class="achievement-meta">
+                <span><i class="ri-flashlight-line"></i> Rapid Prototyping</span>
+                <span><i class="ri-team-line"></i> Team Collaboration</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievement 2 -->
+          <div class="achievement-card" data-reveal="fade-up" data-delay="100">
+            <div class="achievement-icon-wrapper secondary-trophy">
+              <i class="ri-lightbulb-flash-fill"></i>
+            </div>
+            <div class="achievement-content">
+              <div class="achievement-tag">Technical Events & Seminars</div>
+              <h3 class="achievement-heading">Software Development & Emerging Tech</h3>
+              <p class="achievement-desc">
+                Participated in technical events and project-based activities focused on software development and emerging technologies.
+              </p>
+              <div class="achievement-meta">
+                <span><i class="ri-code-s-line"></i> Problem Solving</span>
+                <span><i class="ri-book-read-line"></i> Continuous Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section" id="contact">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-badge"><i class="ri-chat-smile-2-line"></i> Let's Connect</span>
+          <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+          <p class="section-subtitle">Have a project idea, internship opportunity, or just want to discuss technology? Reach out anytime!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details Cards -->
+          <div class="contact-info-column" data-reveal="fade-up">
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="ri-mail-send-fill"></i></div>
+              <div class="contact-card-text">
+                <span class="contact-title">Email Address</span>
+                <a href="mailto:ajayjitd2025@gmail.com" class="contact-link">ajayjitd2025@gmail.com</a>
+                <span class="contact-sub">Direct email for enquiries</span>
+              </div>
+              <a href="mailto:ajayjitd2025@gmail.com" class="card-action-btn" title="Send Email"><i class="ri-arrow-right-line"></i></a>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="ri-phone-fill"></i></div>
+              <div class="contact-card-text">
+                <span class="contact-title">Phone Number</span>
+                <a href="tel:+916360439348" class="contact-link">+91 63604 39348</a>
+                <span class="contact-sub">Available Mon - Sat</span>
+              </div>
+              <a href="tel:+916360439348" class="card-action-btn" title="Call"><i class="ri-arrow-right-line"></i></a>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="ri-map-pin-2-fill"></i></div>
+              <div class="contact-card-text">
+                <span class="contact-title">Location</span>
+                <span class="contact-static">Karnataka, India</span>
+                <span class="contact-sub">Open to remote & on-site opportunities</span>
+              </div>
+            </div>
+
+            <div class="social-channels-card">
+              <h4>Connect Across Social Networks</h4>
+              <div class="social-btn-group">
+                <a href="https://www.linkedin.com/in/ajay-kaas-502549341" target="_blank" rel="noopener noreferrer" class="social-badge-btn linkedin">
+                  <i class="ri-linkedin-fill"></i>
+                  <span>LinkedIn Profile</span>
+                </a>
+                <a href="https://github.com/ajayjitd2025-commits" target="_blank" rel="noopener noreferrer" class="social-badge-btn github">
+                  <i class="ri-github-fill"></i>
+                  <span>GitHub Repos</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="contact-form-column" data-reveal="fade-up" data-delay="100">
+            <div class="form-wrapper">
+              <h3 class="form-title">Send a Message</h3>
+              <p class="form-subtitle">Fill in the form below and I'll get back to you promptly.</p>
+              
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="contact-name">Your Full Name <span class="required">*</span></label>
+                  <div class="input-container">
+                    <i class="ri-user-line input-icon"></i>
+                    <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                  </div>
+                  <span class="error-msg" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Your Email Address <span class="required">*</span></label>
+                  <div class="input-container">
+                    <i class="ri-mail-line input-icon"></i>
+                    <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                  </div>
+                  <span class="error-msg" id="email-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <div class="input-container">
+                    <i class="ri-bookmark-line input-icon"></i>
+                    <input type="text" id="contact-subject" name="subject" placeholder="Project collaboration / Opportunity">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">Your Message <span class="required">*</span></label>
+                  <div class="input-container">
+                    <i class="ri-message-3-line input-icon textarea-icon"></i>
+                    <textarea id="contact-message" name="message" rows="4" placeholder="Hello Ajay, I'd like to discuss..." required></textarea>
+                  </div>
+                  <span class="error-msg" id="message-error"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                  <span>Send Message</span>
+                  <i class="ri-send-plane-fill"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo">
+            <span class="logo-badge">AKV</span>
+            <span class="logo-text">Ajay <span class="accent-text">K V</span></span>
+          </a>
+          <p class="footer-bio">
+            Information Science Engineering Student at Jain Institute of Technology. Crafting smart, secure, and user-centric software.
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Quick Connect</h4>
+          <ul>
+            <li><a href="mailto:ajayjitd2025@gmail.com"><i class="ri-mail-line"></i> ajayjitd2025@gmail.com</a></li>
+            <li><a href="tel:+916360439348"><i class="ri-phone-line"></i> +91 63604 39348</a></li>
+            <li><a href="https://www.linkedin.com/in/ajay-kaas-502549341" target="_blank" rel="noopener"><i class="ri-linkedin-fill"></i> LinkedIn</a></li>
+            <li><a href="https://github.com/ajayjitd2025-commits" target="_blank" rel="noopener"><i class="ri-github-fill"></i> GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Ajay K V. All rights reserved.</p>
+        <div class="footer-bottom-actions">
+          <button id="back-to-top" class="back-to-top-btn" aria-label="Back to Top">
+            <span>Back to top</span>
+            <i class="ri-arrow-up-line"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details & Interactive Demo Modals -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Modal">
+        <i class="ri-close-line"></i>
+      </button>
+
+      <div id="modal-content-container">
+        <!-- Content will be injected dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Preview & Download Modal (Exact PDF Mirror) -->
+  <div class="modal-backdrop" id="resume-modal" aria-hidden="true">
+    <div class="modal-card resume-modal-card" role="dialog" aria-modal="true" aria-labelledby="resume-title">
+      <div class="resume-modal-header">
+        <div class="resume-header-titles">
+          <h3 id="resume-title"><i class="ri-file-text-line"></i> Resume Preview – Ajay K V</h3>
+          <p>Information Science Engineering Student</p>
+        </div>
+        <div class="resume-header-controls">
+          <a href="Ajay_KV_Resume.pdf" download="Ajay_KV_Resume.pdf" class="btn btn-sm btn-primary" id="download-uploaded-pdf">
+            <i class="ri-file-download-fill"></i> Download PDF
+          </a>
+          <a href="Ajay_KV_Resume.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-secondary" id="open-uploaded-pdf">
+            <i class="ri-external-link-line"></i> Open in New Tab
+          </a>
+          <button class="modal-close-btn" id="resume-modal-close" aria-label="Close Resume Modal">
+            <i class="ri-close-line"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="resume-paper" id="resume-paper">
+        <!-- Resume Header -->
+        <div class="resume-sheet-header-centered">
+          <h1 class="resume-name-large">AJAY K V</h1>
+          <p class="resume-role-sub">Information science Engineering Student</p>
+          <div class="resume-contact-inline">
+            <a href="mailto:ajayjitd2025@gmail.com">ajayjitd2025@gmail.com</a>
+            <span class="sep">—</span>
+            <a href="tel:+916360439348">+91 63604 39348</a>
+            <span class="sep">—</span>
+            <span>Karnataka, India</span>
+          </div>
+          <div class="resume-links-inline">
+            <a href="https://www.linkedin.com/in/ajay-kaas-502549341" target="_blank" rel="noopener">https://www.linkedin.com/in/ajay-kaas-502549341</a>
+            <span class="sep">—</span>
+            <a href="https://github.com/ajayjitd2025-commits" target="_blank" rel="noopener">https://github.com/ajayjitd2025-commits</a>
+          </div>
+        </div>
+
+        <hr class="resume-divider">
+
+        <!-- Career Objective -->
+        <div class="resume-section">
+          <h2 class="resume-sec-title">Career Objective</h2>
+          <p class="resume-text">
+            Motivated Information Science Engineering student with a strong interest in software development, cybersecurity, artificial intelligence, and problem solving. Possess knowledge of Python, C, Java, web technologies, databases, and development tools. Eager to apply technical skills to real-world projects and continuously learn emerging technologies.
+          </p>
+        </div>
+
+        <!-- Education -->
+        <div class="resume-section">
+          <h2 class="resume-sec-title">Education</h2>
+          <div class="resume-item">
+            <div class="resume-item-top">
+              <strong>Bachelor of Engineering – Information Science and Engineering</strong>
+              <span class="resume-year">2024 – Present</span>
+            </div>
+            <div class="resume-sub">Jain Institute of Technology, Davangere, Karnataka</div>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-item-top">
+              <strong>Pre-University</strong>
+              <span class="resume-year">2022– 2024</span>
+            </div>
+            <div class="resume-sub">Chinmuladri pu college,Chitradurga,Karnataka</div>
+            <div class="resume-sub">Percentage: 88%</div>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-item-top">
+              <strong>SSLC</strong>
+              <span class="resume-year">2022</span>
+            </div>
+            <div class="resume-sub">Indian International CBSE School,Chitradurga</div>
+            <div class="resume-sub">Percentage: 82%</div>
+          </div>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="resume-section">
+          <h2 class="resume-sec-title">Technical Skills</h2>
+          <div class="resume-skills-table">
+            <div class="skill-row">
+              <span class="skill-cat">Programming Languages</span>
+              <span class="skill-val">Python, C, Java</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-cat">Web Technologies</span>
+              <span class="skill-val">HTML, CSS, JavaScript</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-cat">Database</span>
+              <span class="skill-val">MySQL</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-cat">Development Tools</span>
+              <span class="skill-val">VS Code, MS Word, MS Excel, MS PowerPoint</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-cat">Core Concepts</span>
+              <span class="skill-val">Data Structures, Algorithms, DBMS, OOP, Operating Systems</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-cat">Other Interests</span>
+              <span class="skill-val">Cybersecurity, Artificial Intelligence, Machine Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="resume-section">
+          <h2 class="resume-sec-title">Projects</h2>
+          
+          <div class="resume-item">
+            <h3 class="resume-proj-heading">College ERP Management System</h3>
+            <ul class="resume-bullet-list">
+              <li>Developed a college ERP system to manage academic and administrative activities through a centralized platform.</li>
+              <li>Implemented modules for student management, faculty management, attendance, academic records, and other college-related operations.</li>
+              <li>Designed a user-friendly interface to simplify access to college information and improve administrative efficiency.</li>
+              <li><strong>Technologies:</strong> HTML, CSS, JavaScript, Python, MySQL</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <h3 class="resume-proj-heading">Password Strength Analyzer</h3>
+            <ul class="resume-bullet-list">
+              <li>Developed a password security tool that evaluates password strength and provides real-time suggestions for improving security.</li>
+              <li>Explored machine learning approaches such as Naive Bayes and SVM for text-based password classification.</li>
+              <li><strong>Technologies:</strong> Python, Machine Learning, HTML, CSS, JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <h3 class="resume-proj-heading">Emotion-Aware AI Chatbot</h3>
+            <ul class="resume-bullet-list">
+              <li>Designed an AI chatbot concept that analyzes user emotions and generates context-aware responses.</li>
+              <li>Explored facial-expression analysis using computer vision to identify emotions through camera input.</li>
+              <li><strong>Technologies:</strong> Python, AI/ML, Computer Vision</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <h3 class="resume-proj-heading">Cafe Management System</h3>
+            <ul class="resume-bullet-list">
+              <li>Developed a Python-based application for managing cafe items, orders, billing, and customer transactions.</li>
+              <li>Applied programming fundamentals, functions, and data structures to automate common cafe operations.</li>
+              <li><strong>Technologies:</strong> Python</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Achievements -->
+        <div class="resume-section">
+          <h2 class="resume-sec-title">Achievements</h2>
+          <ul class="resume-bullet-list">
+            <li>Participated in technical hackathons and developed innovative technology-based solutions.</li>
+            <li>Participated in technical events and project-based activities focused on software development and emerging technologies.</li>
+          </ul>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="resume-section">
+          <h2 class="resume-sec-title">Soft Skills</h2>
+          <ul class="resume-bullet-list">
+            <li>Problem Solving</li>
+            <li>Teamwork and Collaboration</li>
+            <li>Communication</li>
+            <li>Quick Learning</li>
+            <li>Leadership</li>
+          </ul>
+        </div>
+
+        <!-- Languages -->
+        <div class="resume-section">
+          <h2 class="resume-sec-title">Languages</h2>
+          <p class="resume-text">English, Kannada, Hindi, Telugu</p>
+        </div>
+
+        <!-- Declaration -->
+        <div class="resume-section resume-declaration-section">
+          <h2 class="resume-sec-title">Declaration</h2>
+          <p class="resume-text">
+            I hereby declare that the information provided above is true and correct to the best of my knowledge.
+          </p>
+          <div class="resume-signature">
+            <strong>Ajay K V</strong>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
